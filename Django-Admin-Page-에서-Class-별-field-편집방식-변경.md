@@ -1,3 +1,11 @@
+아래 코드에서  
+```python
+class ChoiceInline([여기]):
+```
+[여기] 부분에,
+admin.StackedInline 을 넣으면
+
+
 ```python
 from django.contrib import admin
 from polls.models import Question, Choice
